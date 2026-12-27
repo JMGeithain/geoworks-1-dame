@@ -1,0 +1,25 @@
+Dame fuer GeoWorks 1 - Version 1.0
+==================================
+
+Das Brettspiel Dame auf einer Waldwiese. Igel und Fuchs fiebern mit; jede
+Seite spielt ein Mensch oder der Computer.
+
+Installation
+  GeoWorks beenden, DAME.GEO nach GEOWORKS\WORLD kopieren, GeoWorks
+  starten und im GeoManager "Dame" doppelklicken.
+
+Bedienung
+  Klick auf Stein, dann Ziel  ziehen (oder mit der Maus hinueberziehen)
+  Pfeiltasten, Leertaste      auswaehlen, nehmen und setzen
+  Z                           Zug zuruecknehmen
+  H                           Tipp
+  D                           Brett drehen
+  N                           neues Spiel: Namen, Staerke, Regeln
+  T                           Toene ein / aus
+  V                           volle Fenstergroesse
+  F3                          Verlassen
+
+Ein angefangenes Spiel geht beim naechsten Start weiter.
+Spielstand und Optionen: GEOWORKS\STATE\DAME.SAV
+
+Copyright 2026 Johannes Moeller, Apache-Lizenz 2.0.

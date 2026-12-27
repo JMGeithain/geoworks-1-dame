@@ -1,0 +1,62 @@
+# Dame Hilfe -> echtes Hilfefenster (tools/gen_helptext.py).
+# "H " Ueberschrift, "T " Text, "B " Aufzaehlung, "C " Fortsetzung einer
+# Aufzaehlung, "S " hervorgehobene Zeile, leere Zeile = Absatzende.
+S Zum Blättern in dieser Hilfe…
+B Die Bildlaufleiste rechts benutzen oder die Knöpfe Seite hoch und Seite
+C runter unten im Fenster. Schließen oder Esc beendet die Hilfe.
+
+H WORUM GEHT ES?
+T Schlag alle Steine des Gegners oder sperr sie so ein, dass keiner mehr
+T ziehen kann. Der Igel spielt mit den weißen Steinen und beginnt, der Fuchs
+T hat die roten.
+
+H ZIEHEN
+B Klick auf einen Stein und dann auf das Zielfeld, oder zieh ihn mit der Maus
+C hinüber.
+B Steine mit goldenem Rand können ziehen. Ist einer aufgenommen, zeigen goldene
+C Flecken, wohin. Noch ein Klick auf ihn oder Esc setzt ihn wieder ab.
+B Steine ziehen ein Feld schräg vorwärts.
+
+H SCHLAGEN
+B Steht schräg vor dir ein gegnerischer Stein und ist das Feld dahinter frei,
+C springst du darüber.
+B Geht es von dort weiter, springst du weiter. Gibt es mehrere Wege, wählst du
+C jedes Mal das nächste Feld. Du kannst auch gleich auf das letzte Feld
+C klicken.
+B Wer schlagen kann, muss schlagen.
+
+H DIE DAME
+T Erreicht ein Stein die letzte Reihe, bekommt er eine Krone. Eine Dame zieht
+T vorwärts und rückwärts, so weit sie will. Beim Schlagen landet sie direkt
+T hinter dem geschlagenen Stein.
+
+H UNENTSCHIEDEN
+T Ziehen 50 Züge lang nur Damen und wird nichts geschlagen, endet das Spiel
+T unentschieden. Jeder Zug einer Seite zählt dabei.
+
+H NEUES SPIEL
+B Die Taste N öffnet eine Tafel. Namen eintippen (der alte verschwindet
+C dabei); der Knopf daneben wechselt zwischen Mensch und Computer.
+B Computer: fünf Spielstärken von kinderleicht bis meisterhaft.
+B Regeln: Auf Wunsch zieht die Dame nur ein Feld weit, oder der Schlagzwang
+C entfällt.
+B Mit Tasten: Pfeil auf und ab wechselt die Zeile, Pfeil links und rechts
+C ändert sie. Eingabe beginnt das Spiel, Esc bricht ab.
+
+H HILFEN
+B Tipp (Taste H) schlägt einen Zug vor.
+B Zurück (Taste Z) nimmt den letzten Zug zurück; gegen den Computer auch
+C seine Antwort. Auch ein verlorenes Spiel geht so weiter.
+
+H TASTEN
+B Pfeiltasten: Feld auswählen. Leertaste oder Eingabe: Stein nehmen und setzen.
+B N: neues Spiel. Z: Zug zurück. H: Tipp. D: Brett drehen.
+B T: Töne ein oder aus. V: volle Fenstergröße.
+
+H MENÜ OPTIONEN
+T Töne, mögliche Züge, Käfer und Schmetterling und die kurze Animation ein- und
+T ausschalten.
+
+H SPIELSTAND
+T Ein angefangenes Spiel geht beim nächsten Start weiter. Spielstand und
+T Optionen stehen in GEOWORKS\STATE\DAME.SAV.
