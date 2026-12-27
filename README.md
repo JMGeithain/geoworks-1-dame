@@ -67,7 +67,7 @@ SVGA 800x600 (16 Farben), in Basebox mit dem 64K-Treiber `BB72_64.GEO`
 (1080x607). Start aus dem GeoManager, Maus, Ziehen, Tasten, Menüs, Hilfe, Info,
 minimieren, verlassen und fortsetzen, ganze Partien Computer gegen Computer. Im
 Emulator-Test stimmen die erlaubten Züge mit einer zweiten Rechnung überein, und
-nirgends bleiben Bildreste stehen. Die Töne sind noch nicht angehört.
+nirgends bleiben Bildreste stehen.
 
 ## Lizenz
 
